@@ -59,8 +59,8 @@ export default function Home() {
                 {data ? <>
                     <Text>Account Number:12359867</Text>
                     <Text>Account Balance:201948</Text>
-                    <Text>Registered Mobile Number:99675728</Text>
-                    <Text>You have to much balance kindly give to poor people</Text>
+                    <Text>Registered Mobile Number:9967573228</Text>
+                    <Text>You have too much balance, kindly give to poor people like me!😁</Text>
                     
                 </>: "Unlock your data"}
             </Text>
@@ -68,6 +68,10 @@ export default function Home() {
             <Button
                 title="Unlock My Data"
                 onPress={handleBiometricLogin}
+            />
+            <Button 
+                title="hide you data"
+                onPress={()=>setData(false)}
             />
 
             <Button

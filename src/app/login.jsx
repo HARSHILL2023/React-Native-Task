@@ -56,7 +56,7 @@ export default function Login() {
             <Button title="Login" onPress={handlelogin} />
 
             <Button title="register" onPress={()=>{
-                router.push()
+                router.push("/register")
             }}/>
         </View>
     );
