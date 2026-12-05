@@ -10,6 +10,7 @@ export default function Login() {
     const [err, setErr] = useState("");
 
     const handlelogin = async () => {
+          router.push("/home");
         const data = await AsyncStorage.getItem("obj");
 
         if (!data) {
@@ -35,6 +36,7 @@ export default function Login() {
     };
 
     return (
+      
             <View style={styles.container}>
             <Text style={styles.heading}>Login</Text>
 

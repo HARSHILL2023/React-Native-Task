@@ -74,6 +74,8 @@ export default function Home() {
                 onPress={()=>setData(false)}
             />
 
+            <Button title="Emergency conacts" onPress={()=>{router.push("/emergency")}}/>
+
             <Button
                 title="Logout"
                 onPress={handleLogout}

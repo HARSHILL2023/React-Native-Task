@@ -12,6 +12,16 @@ export default function TabLayout() {
                 name="explore"
                 options={{ title: "Explore" }}
             />
+
+            <Tabs.Screen 
+                name="emergency"
+                options={{title:"emergency"}}
+            />
+             <Tabs.Screen 
+                name="location"
+                options={{title:"location"}}
+            />
+
         </Tabs>
     );
 }
