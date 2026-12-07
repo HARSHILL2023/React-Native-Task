@@ -21,6 +21,14 @@ export default function TabLayout() {
                 name="location"
                 options={{title:"location"}}
             />
+            <Tabs.Screen 
+                name="sos"
+                options={{title:"sos"}}
+            />
+            <Tabs.Screen 
+                name="noti"
+                options={{title:"noti"}}
+            />
 
         </Tabs>
     );
