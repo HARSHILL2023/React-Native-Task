@@ -26,7 +26,11 @@ export default function TabLayout() {
             />
             <Tabs.Screen 
             name="scanner"
-            options={{title:"qr scan karle"}}
+            options={{title:"QR Scanner"}}
+            />
+            <Tabs.Screen
+                name="history"
+                options={{ title: "Scan History" }}
             />
 
 

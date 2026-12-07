@@ -19,7 +19,16 @@
         "monochromeImage": "./assets/images/android-icon-monochrome.png"
       }
     },
-    "predictiveBackGestureEnabled": false
+    "predictiveBackGestureEnabled": false,
+    "plugins": [
+      [
+        "expo-camera",
+        {
+          "cameraPermission": "Allow project-1 to use your camera.",
+          "recordAudioAndroid": false
+        }
+      ]
+    ]
   },
   "web": {
     "output": "server",
