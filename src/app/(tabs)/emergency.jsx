@@ -48,15 +48,9 @@ export default function Emergency() {
         }
     };
 
-    const addContact = async (contact) => {
-        const alreadyAdded = selectedContacts.some(
-            (item) => item.id === contact.id
-        );
 
-        if (alreadyAdded) {
-            Alert.alert("Info", "Contact already added");
-            return;
-        }
+    const addContact = async (contact) => {
+
 
         const updatedContacts = [...selectedContacts, contact];
 
@@ -73,9 +67,7 @@ export default function Emergency() {
     };
     
     const removeContact = async (id) => {
-        const updatedContacts = selectedContacts.filter(
-            (contact) => contact.id !== id
-        );
+        const updatedContacts = selectedContacts.filter((contact) => contact.id !== id);
 
         setSelectedContacts(updatedContacts);
 

@@ -4,7 +4,7 @@ import { router, useFocusEffect } from "expo-router";
 import { useCallback, useState } from "react";
 import { Alert, Button, Text, View } from "react-native";
 import * as LocalAuth from "expo-local-authentication";
-import { getScanHistory } from "../../utils/scanHistory";
+
 
 export default function Home() {
     const [obj, setObj] = useState({});
